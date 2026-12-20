@@ -1,0 +1,449 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SALON - Luxury Hair and Beauty in Dharmapuri</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Syne:wght@400..800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "tertiary-fixed": "#e6e2df",
+              "on-tertiary-fixed": "#1c1b1a",
+              "outline-variant": "#444748",
+              "on-secondary-fixed-variant": "#5c4300",
+              "primary-fixed": "#e5e2e1",
+              "secondary-fixed": "#ffdf9f",
+              "primary-fixed-dim": "#c8c6c5",
+              "on-secondary": "#402d00",
+              "secondary": "#ebc168",
+              "surface-tint": "#c8c6c5",
+              "on-primary-fixed": "#1c1b1b",
+              "on-error-container": "#ffdad6",
+              "on-tertiary": "#31302f",
+              "surface-container": "#201f1f",
+              "primary": "#c8c6c5",
+              "inverse-on-surface": "#313030",
+              "surface-container-highest": "#353434",
+              "on-secondary-fixed": "#261a00",
+              "inverse-primary": "#5f5e5e",
+              "background": "#141313",
+              "on-surface": "#e5e2e1",
+              "inverse-surface": "#e5e2e1",
+              "on-primary": "#313030",
+              "tertiary-fixed-dim": "#cac6c4",
+              "surface-container-lowest": "#0e0e0e",
+              "on-surface-variant": "#c4c7c7",
+              "surface-container-high": "#2b2a2a",
+              "primary-container": "#1a1a1a",
+              "surface-container-low": "#1c1b1b",
+              "surface": "#141313",
+              "tertiary-container": "#1b1a19",
+              "tertiary": "#cac6c4",
+              "surface-bright": "#3a3939",
+              "on-background": "#e5e2e1",
+              "surface-variant": "#353434",
+              "on-tertiary-container": "#858281",
+              "on-error": "#690005",
+              "error": "#ffb4ab",
+              "secondary-fixed-dim": "#ebc168",
+              "secondary-container": "#735500",
+              "on-primary-container": "#848282",
+              "outline": "#8e9192",
+              "on-primary-fixed-variant": "#474746",
+              "on-tertiary-fixed-variant": "#484645",
+              "error-container": "#93000a",
+              "surface-dim": "#141313",
+              "on-secondary-container": "#f6cb72"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "space-xl": "8rem",
+              "space-md": "2rem",
+              "space-sm": "1rem",
+              "space-lg": "4rem",
+              "gutter": "2rem",
+              "margin": "3rem",
+              "space-xs": "0.5rem"
+            },
+            "fontFamily": {
+              "headline-xl": ["Syne"],
+              "body-sm": ["DM Sans"],
+              "body-md": ["DM Sans"],
+              "headline-md": ["Syne"],
+              "headline-lg": ["Syne"],
+              "headline-sm": ["Syne"],
+              "body-lg": ["DM Sans"],
+              "label-md": ["DM Sans"]
+            },
+            "fontSize": {
+              "headline-xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+              "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+              "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+              "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+              "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+              "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+              "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary selection:text-on-secondary">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 w-full bg-surface dark:bg-surface transition-all duration-200">
+<div class="flex justify-between items-center px-gutter py-space-sm max-w-7xl mx-auto">
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="content_cut">content_cut</span>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-on-surface">SALON</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface font-bold text-label-md tracking-wider hover:text-primary transition-all duration-200" href="#services">SERVICES</a>
+<a class="text-on-surface-variant text-label-md tracking-wider hover:text-on-surface transition-all duration-200" href="#gallery">GALLERY</a>
+<a class="text-on-surface-variant text-label-md tracking-wider hover:text-on-surface transition-all duration-200" href="#about">ABOUT</a>
+<a class="text-on-surface-variant text-label-md tracking-wider hover:text-on-surface transition-all duration-200" href="#testimonials">TESTIMONIALS</a>
+<a class="text-on-surface-variant text-label-md tracking-wider hover:text-on-surface transition-all duration-200" href="#contact">CONTACT</a>
+</nav>
+<div>
+<a class="bg-primary text-on-primary px-space-md py-2 text-label-md font-bold uppercase tracking-widest hover:bg-secondary hover:text-on-secondary transition-all duration-200" href="#booking">Book Now</a>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0" data-alt="A striking high-end luxury hair and beauty salon interior in Dharmapuri featuring avant-garde architectural geometry, minimalist dark charcoal walls, warm ambient gold lighting reflecting off polished concrete floors, sleek styling stations with minimalist mirrors, and high-contrast sophisticated aesthetic." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrC0NQUrVNob3ZL9antcXQYxcenv2QBtLfZFlmgxBwpUnB6e_WDAgMMrKl-xKRcyCwNx5E2HkSMSVw90mV7Q7HRJV_DIsf7HxJoGl-p9rjapW9cD5Hu4SIUMN8kG0gbnioLH7_wz1Uhy2N_1BVu_v0heXA8QuE7ET6BDy4hqTEtrwQHbB0QZeqsUKF9Ycno9NXqdBnoMwCoV45TUBTgDMnzYqZvLzaw0f1oRaw6iuT_DnZbyPH0&#39;)" data-stitch-original-style="7f2efca4ed19e8cc===../../assets/44e097e77c31c86def2e4de2f7667c5d55ee25d070366826d0df48b4fa43eeb2.jpg"></div>
+<div class="absolute inset-0 bg-background/70 z-10"></div>
+<div class="relative z-20 max-w-5xl mx-auto px-gutter text-center py-space-xl">
+<span class="inline-block border border-outline-variant px-4 py-1 text-label-md text-secondary mb-space-md tracking-widest uppercase">Dharmapuri&#39;s Premier Sanctuary</span>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-space-md">Look Good, Feel Great</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto mb-space-lg">Experience uncompromising luxury and elite craftsmanship at our avant-garde hair and beauty sanctuary. Where artistic vision meets meticulous personal care.</p>
+<div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+<a class="w-full sm:w-auto bg-secondary text-on-secondary px-8 py-4 font-bold text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-200 text-center" href="#booking">Book Your Session</a>
+<a class="w-full sm:w-auto border border-outline text-on-surface px-8 py-4 font-bold text-label-md uppercase tracking-widest hover:border-on-surface transition-all duration-200 text-center" href="#services">Explore Services</a>
+</div>
+</div>
+</section>
+<!-- Featured Services Cards -->
+<section class="py-space-xl max-w-7xl mx-auto px-gutter" id="services">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-space-lg">
+<div>
+<span class="text-label-md text-secondary uppercase tracking-widest block mb-2">Curated Treatments</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Services</h2>
+</div>
+<p class="text-on-surface-variant max-w-md mt-4 md:mt-0 font-body-md">Meticulously crafted styling and restorative procedures tailored to your distinctive personality.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="bg-surface-container border border-outline-variant p-8 flex flex-col justify-between group hover:border-secondary transition-all duration-300">
+<div>
+<div class="h-64 w-full bg-cover bg-center mb-space-md" data-alt="A professional hair stylist performing a precision haircut and advanced styling in a high-end salon with moody cinematic dark lighting and sharp architectural details, showcasing sophisticated luxury." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrAEqxI4EoR-NMjaESE2AvOgxpH0xSf2rBVPOReW-5IERpxae9k2P3xILxU20OPw_SIGAn136W-_EwIfR5LCpMvqwz031TwvW69UayMnPMv0JLOrd3Q8-WPSmCT89eTKhbRdVTdSGTBWA4U57JcZjAa5bWONsWX4lDPNXRAggkk8UlLFGlpntDTopZH80D4PVDnQ-lGefYsgq01EctHceD6jbP2N-1Bu0iIdXLVkAEN8bo6z1Vs&#39;)" data-stitch-original-style="288d36ac4a7acda4===../../assets/a34a16f7d602e36288a53c99543c2bdb2b831152c97aca71bb4116fb85d80c70.jpg"></div>
+<span class="inline-block border border-outline-variant px-3 py-1 text-label-md text-on-surface-variant mb-4 uppercase">HAIR ARTISTRY</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Precision Cut &amp; Style</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Bespoke cuts crafted to frame your features, accompanied by professional blow-dry and architectural styling.</p>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant">
+<span class="font-headline-sm text-secondary">₹1,500 onwards</span>
+<a class="text-label-md font-bold uppercase tracking-wider text-on-surface group-hover:text-secondary flex items-center gap-1" href="#booking">Reserve <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container border border-outline-variant p-8 flex flex-col justify-between group hover:border-secondary transition-all duration-300">
+<div>
+<div class="h-64 w-full bg-cover bg-center mb-space-md" data-alt="A luxurious facial treatment in progress at a contemporary salon, with soft golden ambient light highlighting skin rejuvenation treatments and minimalist aesthetic." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrAVX2oy7yXS7L_kkDdvpNXaYxrrOZUcb9n60NoGyXBFCOpQUWUlmOckbOBVmW1dc1-RCdZM9J5RpCTA9mNGpAzfjhP-4cH50dKCknLXPPYKwoJyONmX_jaysUnhbx6Nx6ycX_yL2g1AluZAaGDnuJHaJmsSObP5gt_Hp7os3uSzELEWN8jlj28lq45libSx2ZYrsiaqPE6c2w7zkVPkGzpXYGs0SPrGsiOlNgnkuHaMxJl8HD0&#39;)" data-stitch-original-style="19cce0f8d87e4fb4===../../assets/af9a223736c3b8ab942d7b6e50c63d3f69d8f3437422d228702cf4e9b41f7081.jpg"></div>
+<span class="inline-block border border-outline-variant px-3 py-1 text-label-md text-on-surface-variant mb-4 uppercase">SKIN &amp; GLOW</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Avant-Garde Facial</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Deep cleansing, medical-grade exfoliation, and custom botanical masks designed to restore absolute luminosity.</p>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant">
+<span class="font-headline-sm text-secondary">₹2,800 onwards</span>
+<a class="text-label-md font-bold uppercase tracking-wider text-on-surface group-hover:text-secondary flex items-center gap-1" href="#booking">Reserve <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container border border-outline-variant p-8 flex flex-col justify-between group hover:border-secondary transition-all duration-300">
+<div>
+<div class="h-64 w-full bg-cover bg-center mb-space-md" data-alt="A professional hair coloring and balayage session under artistic studio lighting, showing vibrant hues and high fashion styling inside a luxury salon." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrABzjL6aVzosNSOhczewhsl0guTIQfNA3kdEIU_CxZv1sYf0wNVMOLZYWDyFT4VY-xRhizjEGJ11N-sVQBhwZh8_Otj1-wQAeP1H1BWN5d5CsV1qxLa95N7jo2A_lVG-EgCqfBUroFOoQeaJwbHSBLWKVUs2zfvHr_w1EmQYw3uTBsglrifk6-A3PZ-_H_ebnwmWm95EKwd7lvgY-GosJolEl4-blpWJ0NDQpkC2O4hmZzWOHM&#39;)" data-stitch-original-style="6c76e3a94e23c0fb===../../assets/604a57ac70f7d6c9da3b7129299510bb7d757ae729c90172c5fb4df2f87a9a92.jpg"></div>
+<span class="inline-block border border-outline-variant px-3 py-1 text-label-md text-on-surface-variant mb-4 uppercase">COLOR &amp; TREATMENT</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Bespoke Balayage</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Hand-painted multidimensional color highlights custom-mixed to complement your skin tone and personal aesthetic.</p>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant">
+<span class="font-headline-sm text-secondary">₹4,500 onwards</span>
+<a class="text-label-md font-bold uppercase tracking-wider text-on-surface group-hover:text-secondary flex items-center gap-1" href="#booking">Reserve <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-space-xl bg-surface-container-low border-y border-outline-variant" id="about">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<span class="text-label-md text-secondary uppercase tracking-widest block mb-2">Uncompromising Standards</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-md">Why Choose Our Sanctuary</h2>
+<p class="text-on-surface-variant font-body-md mb-8">We reject conventional salon tropes in favor of an elite, contemporary art gallery atmosphere. Every detail is engineered for your absolute comfort and stylistic elevation.</p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container-highest border border-outline-variant text-secondary">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-on-surface mb-1">Master Artisans</h3>
+<p class="text-on-surface-variant font-body-sm">Internationally trained stylists and aestheticians with years of elite editorial and salon experience.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container-highest border border-outline-variant text-secondary">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-on-surface mb-1">Premium Formulation</h3>
+<p class="text-on-surface-variant font-body-sm">We exclusively utilize organic, cruelty-free, luxury-grade hair and skincare products imported globally.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container-highest border border-outline-variant text-secondary">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-on-surface mb-1">Architectural Ambiance</h3>
+<p class="text-on-surface-variant font-body-sm">Immerse yourself in a serene, high-contrast minimalist space designed for absolute privacy and relaxation.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="h-[500px] w-full bg-cover bg-center border border-outline-variant" data-alt="An interior shot of an elite luxury beauty salon in Dharmapuri with modern minimalist decor, sleek chairs, warm gold lighting, and high-end aesthetic touches." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrDV8fKqmNFwlnvsXhQo-j2MMFkXRF9C523WFMZeAxuaCuT9BAtrBqadLcdzUFa1xfpo7j8dZlWFF1wBx4xWur9i6ONLVH5OViv_oTwoYLArZfw0UTtcxPH0et3R-EJkan_Kh88EgtbFBm2RATGe8DqRoDo_5pNGxAuo2vPtYhtNGj_egEmNIHnHF3uxbyDGJ1p_vd87YJ3D1YlltzTZv7-KDF8xXNYVXv9K4fPMhwqiq1R-McI&#39;)" data-stitch-original-style="d95d053a6fd2d8a5===../../assets/2118060296495eb980ab141897bff338658cf7f159fa57b4f4bcef764d7931c5.jpg"></div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container border border-outline-variant p-6 hidden sm:block max-w-xs">
+<p class="font-headline-lg text-secondary mb-1">100%</p>
+<p class="text-on-surface-variant font-body-sm">Dedicated client satisfaction with tailored consultations before every single service.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Before/After Gallery Preview -->
+<section class="py-space-xl max-w-7xl mx-auto px-gutter" id="gallery">
+<div class="text-center max-w-3xl mx-auto mb-space-lg">
+<span class="text-label-md text-secondary uppercase tracking-widest block mb-2">Transformations</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Before &amp; After Gallery</h2>
+<p class="text-on-surface-variant font-body-md">Witness the remarkable artistry of our master stylists through these striking visual transformations.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container border border-outline-variant p-6">
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div>
+<span class="text-label-md text-on-surface-variant uppercase block mb-2">Before</span>
+<div class="h-72 bg-cover bg-center border border-outline-variant" data-alt="A portrait of a client with unstyled hair before professional makeover at a luxury salon." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrBEWBunaa9DDYl2L3N6Xs_j2kwVQ1TDMAKfuUmmssdiqNFAbBIuBTe4gidKH0k2pKLgrT9z9qu-OxEOH-FNduIMf08_Rb5rwUlIV68T8uLL2dID21QZmdbgigJa2JrDDwJjqYW-MEDfSLwbf9543svmGh8W7eAPYSpLpekqoT0kOiRa7mryDXRvvOF2t1HmlZxhrhDIZ_GW04JqnCdOUbwU9UVN0kSuMPV6bss3nPICK9MIBps&#39;)" data-stitch-original-style="746c65b9fe9351be===../../assets/35b4915f8a6e0410117bf70441ac89f67af7bf6e595d90259e16b5b13c6e604c.jpg"></div>
+</div>
+<div>
+<span class="text-label-md text-secondary uppercase block mb-2">After</span>
+<div class="h-72 bg-cover bg-center border border-outline-variant" data-alt="A stunning portrait of the same client after a glamorous hair styling and vibrant color treatment in a high-end salon." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrAfj42AqKFzR58yI6OI7iqVL17FuQtk0cFxIFcVQ4jbu6PbMs2KPyUfmR5GTfv3TAEqI-jih4yKetfTCIu8ywDokqKn5nmfMEz4RbHEU2pqFyptkmQbwJwAhsZBlXV1-7QBR1QZlvX3VoQo2acsX3rTK7-Jt0pHlXDq_O73WtXtWCCzPyFyZZUARqgJIhtv9rIiGwcnnzdTuRMkCuz7DBQWlQPA3dED_uGdCxJp3Kf-wm22Lkw&#39;)" data-stitch-original-style="a349ed86a1fe661d===../../assets/5e154f8129a907664f5440627bd612344c125428560a830a1f545b2f6e8aa711.jpg"></div>
+</div>
+</div>
+<h3 class="font-headline-sm text-on-surface">Platinum Blonde Balayage Transformation</h3>
+<p class="text-on-surface-variant font-body-sm mt-1">Complete color correction and custom styling by Master Stylist Priya.</p>
+</div>
+<div class="bg-surface-container border border-outline-variant p-6">
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div>
+<span class="text-label-md text-on-surface-variant uppercase block mb-2">Before</span>
+<div class="h-72 bg-cover bg-center border border-outline-variant" data-alt="A portrait of a male client with unstyled beard and hair before grooming session." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrBal5-tZV6fVmcTv7bFcD_M6jmmI3jWksitlX00oAUEmzC6nsaEfM2saxEFdTJsUUVHFH_t7b5-Bh2t6UQjOlMQeeHOEhjpZhS8uYApHdG6TCqhHd-Ik9rpo7t2hPeTaBTjm46B3okl0xi9vdDklMTB1C-ssrvLiDy-DZc2xSDcC4qHDVj--4D8bgGPxFzPMAEPeG3zFCkPvLJbF8w9hWxwAji78l3s5idZ2_Bm3FXPkPk_j7Q&#39;)" data-stitch-original-style="ed221170468d95b4===../../assets/a6b96f3c225de9e536c07c535cda78cfbc7fed4db1535774488720e7924bb861.jpg"></div>
+</div>
+<div>
+<span class="text-label-md text-secondary uppercase block mb-2">After</span>
+<div class="h-72 bg-cover bg-center border border-outline-variant" data-alt="A sharp, sophisticated portrait of the male client after professional haircut and precision beard sculpting." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrAnFKf6hhhfrbpv_2koFxB6z1g2gXp3tuYajt5v10sV1cp0rYfZQrt6XMP2U7xxitTKrKmZOZCplsXHlJn-OmxRmd0UVjpDZFpm_VJ2i2ki6YnKGX0-mnmSni6tcz0mL0A8eXPbedPMb7_XUGZ7ow4VlMytasK1Cnf5M9BhHcpVOb5ojjvdmyQMXGaIhutlD5i34ybXQmrhbjGwzBQ8Z1qm3OAVefwL6lPoZRDoBevF0hwzOm0&#39;)" data-stitch-original-style="31cd6166482a1b02===../../assets/ea064f54240e9f51b66c6b45d588e26a8e016e2226ff26d7a3dacf1e7ad1edf1.jpg"></div>
+</div>
+</div>
+<h3 class="font-headline-sm text-on-surface">Executive Grooming &amp; Styling</h3>
+<p class="text-on-surface-variant font-body-sm mt-1">Precision cut, sharp fade, and organic beard treatment.</p>
+</div>
+</div>
+</section>
+<!-- Special Offers Banner -->
+<section class="py-space-lg max-w-7xl mx-auto px-gutter">
+<div class="bg-surface-container-high border border-secondary p-8 md:p-12 relative overflow-hidden flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="absolute -right-12 -bottom-12 text-outline-variant/10 font-headline-xl text-9xl select-none pointer-events-none">SALON</div>
+<div class="relative z-10 max-w-2xl">
+<span class="inline-block bg-secondary text-on-secondary px-3 py-1 text-label-md font-bold uppercase mb-4">Limited Time Offer</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-3">Seasonal Glow Package</h2>
+<p class="text-on-surface-variant font-body-md">Enjoy a complimentary organic hair spa with any advanced facial and hair color service booked this week in Dharmapuri.</p>
+</div>
+<div class="relative z-10 whitespace-nowrap">
+<a class="bg-secondary text-on-secondary px-8 py-4 font-bold text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-200 block text-center" href="#booking">Claim Offer Now</a>
+</div>
+</div>
+</section>
+<!-- Customer Testimonials Slider -->
+<section class="py-space-xl bg-surface-container-low border-y border-outline-variant" id="testimonials">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-3xl mx-auto mb-space-lg">
+<span class="text-label-md text-secondary uppercase tracking-widest block mb-2">Client Experiences</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Words From Our Patrons</h2>
+<p class="text-on-surface-variant font-body-md">Read genuine feedback from clients who have experienced our luxury treatments in Dharmapuri.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container border border-outline-variant p-8 flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+</div>
+<p class="text-on-surface font-body-md italic mb-6">&#34;An absolute game changer for Dharmapuri! The ambiance is pristine, and the hair styling team truly understands avant-garde cuts. I felt like a VIP from start to finish.&#34;</p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant">
+<div class="w-12 h-12 bg-cover bg-center border border-outline-variant" data-alt="Portrait of a sophisticated female client smiling after visiting the luxury salon." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrDpk8gm1zuG7Ks_IxmpaxQuOxRnn2TQCg8bug1Vzh9a0uJ-xYlAy3EwcBepnPw_knVDDrJzoJ8GtQOI8RhTjGVFwSUd9zFz1-vX_vAQWSP22cXNL75I1_KEEZmQsX2t7_tDeN3U05-3gvsj_8Mum0LQpEUN8C9-GjLgLGhs6jIZ88iqJCFFv0r62_cKVtxKV-2Eed36FfCbq0pNp7AoqSmoMz3igkzjY6ybN1grolYqBEjUwCI&#39;)" data-stitch-original-style="a138494f65bb1104===../../assets/5660f64cc2c1a029374823f29ce83709e5bbd4650d3a6523d3a2f28b960da0cc.jpg"></div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Divya Ramesh</h4>
+<p class="text-on-surface-variant font-body-sm">Regular Patron</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant p-8 flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+</div>
+<p class="text-on-surface font-body-md italic mb-6">&#34;The facial treatments are out of this world. My skin has never felt so luminous and rejuvenated. The staff is exceptionally professional and polite.&#34;</p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant">
+<div class="w-12 h-12 bg-cover bg-center border border-outline-variant" data-alt="Portrait of a professional male client satisfied with grooming services at the luxury salon." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrA_iLNsU4Chqwq0PcmRw091WpUgoFnxpsTeN2_EPFYo6uH1Xg-7-XjjaKEt_MtyLHaCvaMlB9ulAlq1P13oR25isKyhN7kmm_A2WIafjfquHLixyGe5rRF-vEOdT92yUtxwzsIGmVQgtwZo2qWV2QBHRDsxWFdezbDAQu82VZ7C1YSaokJepyzNvtU_aJK8NrX7Q8ASiVyEP5xIsHWDRzWffKiC9Zt-WtV5GRQKJh3zyQvE5mM&#39;)" data-stitch-original-style="2fd4a1c456db81cb===../../assets/6378d813dcfff7f64812f2adb7893f22dc50e0577653429b2e6333b8a231d737.jpg"></div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Karthik Sundaram</h4>
+<p class="text-on-surface-variant font-body-sm">Business Executive</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant p-8 flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span class="material-symbols-outlined text-lg" data-icon="star" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+</div>
+<p class="text-on-surface font-body-md italic mb-6">&#34;Got my bridal makeover done here and received endless compliments. The attention to detail and personalized consultation made all the difference.&#34;</p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant">
+<div class="w-12 h-12 bg-cover bg-center border border-outline-variant" data-alt="Portrait of a smiling bride after receiving luxury bridal makeup and styling." style="background-image: url(&#39;https://lh3.googleusercontent.com/aida/ALJJyrAXSXVcYJXtagWTcrIwvlXaLU2e9rYT--ArN_mtu-izsAsZnyMy6R3EbsKTXYKN5pkfswFOYMNr2rxg3UYkD7i-P1E4BgGhtAxPXxX7cphvDI70eQl-Iu5z1RUitBOBpaQwXvigpIhFvXdOAhwnJZkAerAnBeOnt0C0r2ZsHhLwJYoBjm_9lSpZQ430Pv7hkrfkmCa2Q5sWGHoX07GtdUDrYaQtS4UYa1CckgGW0IPKJBPoSWY&#39;)" data-stitch-original-style="6021bd73c3edc8a4===../../assets/d42d0149f2ac72f9376f40f3fa7edd786a394db5f7064f099236b36e91d90e90.jpg"></div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Ananya Krishnan</h4>
+<p class="text-on-surface-variant font-body-sm">Bride</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking / Contact Section with Phone and WhatsApp Buttons -->
+<section class="py-space-xl max-w-7xl mx-auto px-gutter" id="booking">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-surface-container border border-outline-variant p-8 md:p-12">
+<div>
+<span class="text-label-md text-secondary uppercase tracking-widest block mb-2">Get In Touch</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Book Your Appointment</h2>
+<p class="text-on-surface-variant font-body-md mb-8">Ready to transform your look? Reach out directly via phone or WhatsApp, or fill out the booking request form.</p>
+<div class="space-y-6 mb-8">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-surface border border-outline-variant text-secondary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Location</h4>
+<p class="text-on-surface-variant font-body-sm">Near Four Road, Dharmapuri, Tamil Nadu 636701</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="p-3 bg-surface border border-outline-variant text-secondary">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface">Working Hours</h4>
+<p class="text-on-surface-variant font-body-sm">Monday – Sunday: 9:00 AM – 8:30 PM</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 bg-primary text-on-primary px-6 py-4 font-bold text-label-md uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-secondary hover:text-on-secondary transition-all duration-200" href="tel:+919876543210">
+<span class="material-symbols-outlined" data-icon="call">call</span> Call +91 98765 43210
+                    </a>
+<a class="flex-1 bg-[#25D366] text-white px-6 py-4 font-bold text-label-md uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-90 transition-all duration-200" href="https://whatsapp.com" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span> WhatsApp Us
+                    </a>
+</div>
+</div>
+<form class="space-y-6 bg-surface p-8 border border-outline-variant" onsubmit="event.preventDefault(); alert(&#39;Appointment request submitted successfully!&#39;);">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Request Consultation</h3>
+<p class="text-on-surface-variant font-body-sm mb-6">Fill in your details and our front desk will confirm your slot within 30 minutes.</p>
+<div>
+<label class="block text-label-md text-on-surface uppercase mb-2">Full Name</label>
+<input class="w-full bg-surface-container border border-outline-variant px-4 py-3 text-on-surface focus:border-secondary focus:ring-0 outline-none transition-all duration-200" placeholder="Enter your name" required type="text">
+</div>
+<div>
+<label class="block text-label-md text-on-surface uppercase mb-2">Phone Number</label>
+<input class="w-full bg-surface-container border border-outline-variant px-4 py-3 text-on-surface focus:border-secondary focus:ring-0 outline-none transition-all duration-200" placeholder="+91 98765 43210" required type="tel">
+</div>
+<div>
+<label class="block text-label-md text-on-surface uppercase mb-2">Select Service</label>
+<select class="w-full bg-surface-container border border-outline-variant px-4 py-3 text-on-surface focus:border-secondary focus:ring-0 outline-none transition-all duration-200">
+<option>Precision Cut &amp; Style</option>
+<option>Avant-Garde Facial</option>
+<option>Bespoke Balayage</option>
+<option>Executive Grooming</option>
+<option>Bridal Makeover</option>
+</select>
+</div>
+<div>
+<label class="block text-label-md text-on-surface uppercase mb-2">Preferred Date &amp; Time</label>
+<input class="w-full bg-surface-container border border-outline-variant px-4 py-3 text-on-surface focus:border-secondary focus:ring-0 outline-none transition-all duration-200" required type="datetime-local">
+</div>
+<button class="w-full bg-secondary text-on-secondary py-4 font-bold text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-200" type="submit">Submit Request</button>
+</form>
+</div>
+</section>
+<!-- Floating WhatsApp Chat Button -->
+<div class="fixed bottom-6 right-6 z-50">
+<a aria-label="WhatsApp Chat" class="w-14 h-14 bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300" href="https://whatsapp.com" target="_blank">
+<span class="material-symbols-outlined text-2xl" data-icon="chat">chat</span>
+</a>
+</div>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-space-md max-w-7xl mx-auto">
+<div class="flex items-center space-x-3 mb-4 md:mb-0">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="content_cut">content_cut</span>
+<span class="text-headline-sm font-headline-sm text-on-surface">SALON</span>
+</div>
+<div class="flex flex-wrap justify-center gap-6 mb-4 md:mb-0">
+<a class="text-on-surface-variant text-body-sm hover:text-on-surface transition-all duration-200" href="#services">Services</a>
+<a class="text-on-surface-variant text-body-sm hover:text-on-surface transition-all duration-200" href="#gallery">Gallery</a>
+<a class="text-on-surface-variant text-body-sm hover:text-on-surface transition-all duration-200" href="#booking">Booking</a>
+<a class="text-on-surface-variant text-body-sm hover:text-on-surface transition-all duration-200" href="#contact">Contact</a>
+</div>
+<p class="text-on-surface-variant text-body-sm">© 2026 SALON. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

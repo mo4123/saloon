@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Syne", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-salon-bg: #141313;
+  --color-salon-lowest: #0e0e0e;
+  --color-salon-low: #1c1b1b;
+  --color-salon-surface: #201f1f;
+  --color-salon-high: #2b2a2a;
+  --color-salon-highest: #353434;
+  --color-salon-primary: #c8c6c5;
+  --color-salon-on-primary: #313030;
+  --color-salon-gold: #ebc168;
+  --color-salon-gold-soft: #ffdf9f;
+  --color-salon-on-gold: #402d00;
+  --color-salon-text: #e5e2e1;
+  --color-salon-muted: #c4c7c7;
+  --color-salon-outline: #8e9192;
+  --color-salon-border: #444748;
+  --color-whatsapp: #25d366;
+}
+
+@layer base {
+  html {
+    background-color: #141313;
+    color: #e5e2e1;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Syne", sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ebc168;
+    outline-offset: 2px;
+  }
+
+  /* Ensure native datetime-local calendar icon is visible on dark backgrounds */
+  input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.85) sepia(0.25) saturate(2) hue-rotate(10deg);
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: "Syne", sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

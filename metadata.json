@@ -1,0 +1,6 @@
+{
+  "name": "SALON - Luxury Hair & Beauty Sanctuary",
+  "description": "Experience uncompromising luxury and elite craftsmanship at SALON in Dharmapuri. Precision cuts, avant-garde facials, bespoke balayage, and executive grooming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
